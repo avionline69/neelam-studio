@@ -1,0 +1,6 @@
+{
+  "name": "Neelam Studio",
+  "description": "Neelam Studio, Madanpur Kharsia — stationery, school and office supplies, passport-size photos and online form assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
